@@ -11,7 +11,8 @@ Desenvolvimento de software, automação de processos e soluções inteligentes 
 
 **Atendimento remoto em todo o Brasil.**
 
-[🌐 Conheça nosso site](https://herberdigital.pages.dev/) | [📩 Solicite um orçamento](https://herberdigital.pages.dev/contato/)
+[![Conheça nosso site](https://img.shields.io/badge/CONHEÇA_NOSSO_SITE-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://herberdigital.pages.dev/)
+[![Solicite um orçamento](https://img.shields.io/badge/SOLICITE_UM_ORÇAMENTO-198754?style=for-the-badge&logo=maildotru&logoColor=white)](https://herberdigital.pages.dev/contato/)
 
 </div>
 
@@ -57,9 +58,9 @@ Nosso objetivo é utilizar a tecnologia para resolver problemas reais de maneira
 
 ## Portfólio e conteúdos
 
-- [Conheça nosso portfólio](https://herberdigital.pages.dev/portfolio/)
-- [Acesse nosso blog](https://herberdigital.pages.dev/blog/)
-- [Conheça todos os nossos serviços](https://herberdigital.pages.dev/servicos/)
+[![Portfólio](https://img.shields.io/badge/PORTFÓLIO-0078D4?style=for-the-badge)](https://herberdigital.pages.dev/portfolio/)
+[![Blog](https://img.shields.io/badge/BLOG-0078D4?style=for-the-badge)](https://herberdigital.pages.dev/blog/)
+[![Serviços](https://img.shields.io/badge/SERVIÇOS-0078D4?style=for-the-badge)](https://herberdigital.pages.dev/servicos/)
 
 Os códigos-fonte dos projetos comerciais são mantidos em repositórios privados, preservando a propriedade intelectual e a confidencialidade das soluções desenvolvidas.
 
@@ -71,7 +72,7 @@ Os códigos-fonte dos projetos comerciais são mantidos em repositórios privado
 
 Conte-nos sobre seu projeto e descubra como a tecnologia pode ajudar seu negócio.
 
-### [➡️ SOLICITE SEU ORÇAMENTO](https://herberdigital.pages.dev/contato/)
+[![Solicite seu orçamento](https://img.shields.io/badge/SOLICITE_SEU_ORÇAMENTO-198754?style=for-the-badge&logo=maildotru&logoColor=white)](https://herberdigital.pages.dev/contato/)
 
 [herberdigital.pages.dev](https://herberdigital.pages.dev/)
 
