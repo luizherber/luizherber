@@ -1,16 +1,80 @@
-## Hi there 👋
 
-<!--
-**luizherber/luizherber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://github.com/luizherber.png" width="160" alt="Herber Digital">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Herber Digital
+
+### Tecnologia sob medida para transformar seu negócio.
+
+Desenvolvimento de software, automação de processos e soluções inteligentes para empresas, profissionais e startups.
+
+**Atendimento remoto em todo o Brasil.**
+
+[🌐 Conheça nosso site](https://herberdigital.pages.dev/) | [📩 Solicite um orçamento](https://herberdigital.pages.dev/contato/)
+
+</div>
+
+---
+
+## Sobre a Herber Digital
+
+A Herber Digital desenvolve soluções tecnológicas personalizadas para empresas que desejam modernizar suas operações, reduzir tarefas manuais, aumentar a produtividade e transformar ideias em soluções digitais.
+
+Nosso objetivo é utilizar a tecnologia para resolver problemas reais de maneira eficiente, segura e escalável.
+
+## Nossos serviços
+
+| Serviço | Solução |
+|---|---|
+| 💻 Desenvolvimento de software | [Sistemas personalizados para empresas](https://herberdigital.pages.dev/servicos/desenvolvimento-de-sistemas/) |
+| ⚙️ Automação de processos | [Automatização de tarefas e rotinas empresariais](https://herberdigital.pages.dev/servicos/automacao-de-processos/) |
+| 🤖 Inteligência artificial | [Soluções inteligentes aplicadas aos negócios](https://herberdigital.pages.dev/servicos/inteligencia-artificial/) |
+| 💬 Chatbots | [Automação de atendimento](https://herberdigital.pages.dev/servicos/chatbots/) |
+| 🌐 Criação de sites | [Sites profissionais e institucionais](https://herberdigital.pages.dev/servicos/criacao-de-sites/) |
+| 🎯 Landing pages | [Páginas direcionadas à conversão](https://herberdigital.pages.dev/servicos/landing-pages/) |
+| 🔗 Integração de sistemas | [Integrações entre plataformas e APIs](https://herberdigital.pages.dev/servicos/integracao-de-sistemas/) |
+| 📊 Dashboards | [Painéis gerenciais e relatórios](https://herberdigital.pages.dev/servicos/dashboards-e-relatorios/) |
+| 📑 Automação de planilhas | [Automatização de planilhas e controles](https://herberdigital.pages.dev/servicos/automacao-de-planilhas/) |
+| 🛠️ Manutenção de sistemas | [Correções e melhorias em sistemas existentes](https://herberdigital.pages.dev/servicos/manutencao-de-sistemas/) |
+
+## Para quem desenvolvemos
+
+- Pequenas e médias empresas.
+- Startups e empreendedores.
+- Profissionais autônomos.
+- Prestadores de serviços.
+- Empresas que precisam automatizar processos internos.
+- Negócios que desejam modernizar seus sistemas.
+
+## Nossos diferenciais
+
+- Desenvolvimento personalizado.
+- Soluções focadas nas necessidades do negócio.
+- Segurança e privacidade das informações.
+- Automação de atividades repetitivas.
+- Atendimento remoto em todo o Brasil.
+
+## Portfólio e conteúdos
+
+- [Conheça nosso portfólio](https://herberdigital.pages.dev/portfolio/)
+- [Acesse nosso blog](https://herberdigital.pages.dev/blog/)
+- [Conheça todos os nossos serviços](https://herberdigital.pages.dev/servicos/)
+
+Os códigos-fonte dos projetos comerciais são mantidos em repositórios privados, preservando a propriedade intelectual e a confidencialidade das soluções desenvolvidas.
+
+---
+
+<div align="center">
+
+## Vamos transformar sua ideia em realidade?
+
+Conte-nos sobre seu projeto e descubra como a tecnologia pode ajudar seu negócio.
+
+### [➡️ SOLICITE SEU ORÇAMENTO](https://herberdigital.pages.dev/contato/)
+
+[herberdigital.pages.dev](https://herberdigital.pages.dev/)
+
+**Herber Digital — Tecnologia, inovação e eficiência.**
+
+</div>
